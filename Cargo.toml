@@ -18,6 +18,11 @@ tower-http = { version = "0.6", features = ["fs"], optional = true }
 serde = { version = "1", features = ["derive"] }
 wasm-bindgen = { version = "0.2" }
 console_error_panic_hook = { version = "0.1", optional = true }
+reqwest = { version = "0.12", features = ["json"], optional = true }
+dotenvy = { version = "0.15", optional = true }
+chrono = { version = "0.4", optional = true }
+imap = { version = "2", optional = true }
+native-tls = { version = "0.2", optional = true }
 
 [features]
 hydrate = [
@@ -33,6 +38,11 @@ ssr = [
     "dep:tokio",
     "dep:tower",
     "dep:tower-http",
+    "dep:reqwest",
+    "dep:dotenvy",
+    "dep:chrono",
+    "dep:imap",
+    "dep:native-tls",
 ]
 
 [package.metadata.cargo-all-features]
